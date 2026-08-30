@@ -1,0 +1,2 @@
+# Zata
+Scrip termux
